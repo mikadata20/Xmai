@@ -1,0 +1,120 @@
+.csv-import {
+    padding: var(--spacing-lg);
+}
+
+.csv-import h3 {
+    margin-bottom: var(--spacing-lg);
+    color: var(--color-text);
+}
+
+.csv-import h4 {
+    margin: var(--spacing-lg) 0 var(--spacing-md);
+    color: var(--color-text);
+    font-size: 1.125rem;
+}
+
+.drop-zone {
+    border: 2px dashed var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xxl);
+    text-align: center;
+    background: var(--color-bg-secondary);
+    transition: all var(--transition-normal);
+    cursor: pointer;
+}
+
+.drop-zone:hover {
+    border-color: var(--color-primary);
+    background: rgba(99, 102, 241, 0.05);
+}
+
+.drop-zone-icon {
+    font-size: 4rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.drop-zone p {
+    color: var(--color-text);
+    margin: var(--spacing-sm) 0;
+}
+
+.drop-zone-or {
+    color: var(--color-text-muted);
+    font-size: 0.875rem;
+    margin: var(--spacing-md) 0;
+}
+
+.drop-zone-hint {
+    color: var(--color-text-muted);
+    font-size: 0.75rem;
+    margin-top: var(--spacing-lg);
+}
+
+.file-info {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-lg);
+    background: var(--color-bg-secondary);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.file-icon {
+    font-size: 2.5rem;
+}
+
+.file-name {
+    font-weight: 500;
+    color: var(--color-text);
+}
+
+.file-size {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    margin-top: 0.25rem;
+}
+
+.mapping-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.mapping-item label {
+    display: block;
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-text-muted);
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.preview-table {
+    overflow-x: auto;
+    margin-bottom: var(--spacing-lg);
+}
+
+.error-list {
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid var(--color-danger);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+}
+
+.error-list h4 {
+    color: var(--color-danger);
+    margin-top: 0;
+}
+
+.error-list ul {
+    margin: var(--spacing-md) 0 0;
+    padding-left: var(--spacing-lg);
+    color: var(--color-text-muted);
+    font-size: 0.875rem;
+}
+
+.error-list li {
+    margin: var(--spacing-sm) 0;
+}
